@@ -1,0 +1,36 @@
+<!doctype html>
+<html>
+<head>
+ <title>Assignment 2</title>
+
+ <script>
+ function display1()
+{
+let user = {id: 101, firstname: "Jane", lastname: "Doe", city: "Mumbai", country: "India", role: "Admin"};
+
+
+
+let {firstname,...otherinfo}=user;  //Rest and destructuring
+
+
+console.log( firstname );
+console.log(otherinfo);
+
+let updateduser={...otherinfo,anothercity:"chennai"};  //Spread
+
+console.log(updateduser);
+
+}
+</script>
+</head>
+
+<body>
+
+<form>
+
+<input type="button" value="click" onclick="display1();" /><br>
+
+</form>
+
+</body>
+</html>
